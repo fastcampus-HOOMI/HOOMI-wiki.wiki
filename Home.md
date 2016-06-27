@@ -1,4 +1,4 @@
-Welcome to the HOOMI wiki!
+# Welcome to the HOOMI wiki!
 
 ## 미디어를 활용한 엣지있는 이력서 관리
 
