@@ -5,3 +5,6 @@
 
 ### ◈ 공유 문서
   - [API](https://github.com/najanda89/HOOMI-wiki/wiki/API)
+
+### ◈ 팀프로젝트 일지
+  - [2016.6.27]()
