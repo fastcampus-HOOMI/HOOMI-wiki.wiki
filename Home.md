@@ -12,7 +12,7 @@
  - https://github.com/fastcampus-HOOMI/Web-HOOMI
 
 
-### 협업 관리 툴
+## 협업 관리 툴
 
 * trello
  - https://trello.com/b/Cp7mjQ8i/hoomi-dashboard
