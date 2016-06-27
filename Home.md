@@ -4,6 +4,8 @@
 
 ![](http://cfile27.uf.tistory.com/image/23395833551CF97E2155C9)
 
+## team 공동 문서 wiki
+- https://github.com/najanda89/HOOMI-wiki/wiki
 
 ## iOS Github
  - https://github.com/fastcampus-HOOMI/iOS-HOOMI
