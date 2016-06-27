@@ -7,4 +7,4 @@
   - [API](https://github.com/najanda89/HOOMI-wiki/wiki/API)
 
 ### ◈ 팀프로젝트 일지
-  - [2016.6.27]()
+  - [2016.6.27](https://github.com/najanda89/HOOMI-wiki/wiki/2016.6.27-%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9D%BC%EA%B8%B0)
