@@ -2,6 +2,7 @@
   - [최초 팀 회의](https://github.com/najanda89/HOOMI-wiki/wiki/%EC%B5%9C%EC%B4%88-%ED%8C%80-%ED%9A%8C%EC%9D%98)
   - [1차 발표 문서](https://github.com/najanda89/HOOMI-wiki/wiki/1%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EB%AC%B8%EC%84%9C)
   - [1차 발표 후, feedback 사항](https://github.com/najanda89/HOOMI-wiki/wiki/1%EC%B0%A8-%EB%B0%9C%ED%91%9C-%ED%9B%84,-feedback-%EC%82%AC%ED%95%AD)
+  - [Project 핵심 기능 협의 마일스톤 및 스케줄링 회의록](https://github.com/najanda89/HOOMI-wiki/wiki/Project-%ED%95%B5%EC%8B%AC-%EA%B8%B0%EB%8A%A5-%ED%98%91%EC%9D%98---%EB%A7%88%EC%9D%BC%EC%8A%A4%ED%86%A4-%EB%B0%8F-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ### ◈ 공유 문서
   - [API](https://github.com/najanda89/HOOMI-wiki/wiki/API)
