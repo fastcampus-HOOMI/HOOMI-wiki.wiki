@@ -6,6 +6,7 @@
 
 ### ◈ 공유 문서
   - [API](https://github.com/najanda89/HOOMI-wiki/wiki/API)
+  - [1차 마일스톤 이후 변경 사항](https://github.com/najanda89/HOOMI-wiki/wiki/%EA%B3%B5%EC%9C%A0-%EB%B3%80%EA%B2%BD-%EC%82%AC%ED%95%AD)
 
 ### ◈ 팀프로젝트 일지
   - [2016.6.27](https://github.com/najanda89/HOOMI-wiki/wiki/2016.6.27-%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9D%BC%EA%B8%B0)
