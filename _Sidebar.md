@@ -9,6 +9,7 @@
   - [1차 마일스톤 이후 변경 사항](https://github.com/najanda89/HOOMI-wiki/wiki/%EA%B3%B5%EC%9C%A0-%EB%B3%80%EA%B2%BD-%EC%82%AC%ED%95%AD)
   - [Data Network flow](https://github.com/fastcampus-HOOMI/iOS-HOOMI/wiki/Data-Network-flow)
   - [기본적인 회원가입, 로그인 API 문서](https://gist.github.com/LeoHeo/c698ab648224f8a60b639ddfb139c2b2)
+  - [메인 페이지 2마일스톤 수정 기획안](https://github.com/najanda89/HOOMI-wiki/wiki/2%EB%A7%88%EC%9D%BC%EC%8A%A4%ED%86%A4-%EA%B8%B0%EB%8A%A5-%ED%99%95%EC%9E%A5%EC%95%88)
 
 ### ◈ 팀프로젝트 일지
   - [2016.6.27](https://github.com/najanda89/HOOMI-wiki/wiki/2016.6.27-%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9D%BC%EA%B8%B0)
