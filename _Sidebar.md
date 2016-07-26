@@ -5,7 +5,7 @@
   - [Project 핵심 기능 협의 및 마일스톤 스케줄링](https://github.com/najanda89/HOOMI-wiki/wiki/Project-%ED%95%B5%EC%8B%AC-%EA%B8%B0%EB%8A%A5-%ED%98%91%EC%9D%98---%EB%A7%88%EC%9D%BC%EC%8A%A4%ED%86%A4-%EB%B0%8F-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ### ◈ 공유 문서
-  - [API](https://github.com/najanda89/HOOMI-wiki/wiki/API)
+  - [API](https://gist.github.com/LeoHeo/c698ab648224f8a60b639ddfb139c2b2)
   - [1차 마일스톤 이후 변경 사항](https://github.com/najanda89/HOOMI-wiki/wiki/%EA%B3%B5%EC%9C%A0-%EB%B3%80%EA%B2%BD-%EC%82%AC%ED%95%AD)
   - [Data Network flow](https://github.com/fastcampus-HOOMI/iOS-HOOMI/wiki/Data-Network-flow)
   - [기본적인 회원가입, 로그인 API 문서](https://gist.github.com/LeoHeo/c698ab648224f8a60b639ddfb139c2b2)
