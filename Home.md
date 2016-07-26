@@ -20,8 +20,6 @@
  - https://trello.com/b/Cp7mjQ8i/hoomi-dashboard
 
 * google docs
- - (생성 후 링크 공유)
-
 * Git
 * github
 * slack
